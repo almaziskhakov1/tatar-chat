@@ -1,0 +1,43 @@
+:root{
+  --bg:#0b1220;
+  --card:#0f1724;
+  --accent:#38bdf8;
+  --muted:#94a3b8;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:var(--bg);
+  color:#e6eef8;
+  display:flex;
+  min-height:100vh;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.wrap{
+  width:820px;
+  max-width:100%;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid rgba(255,255,255,0.03);
+  padding:18px;
+  border-radius:12px;
+}
+h1{font-size:18px;margin:0 0 12px;color:var(--accent)}
+#videos{display:flex;gap:12px;justify-content:center;margin-bottom:12px}
+.video-box{width:360px;max-width:48%}
+.label{font-size:12px;color:var(--muted);margin-bottom:6px}
+video{width:100%;height:210px;background:#000;border-radius:8px;border:1px solid rgba(255,255,255,0.04)}
+#controls{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+button{background:var(--accent);border:none;color:#012;padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:600}
+button:disabled{opacity:0.5;cursor:default}
+#status{margin-left:8px;color:var(--muted)}
+#chat{background:var(--card);padding:10px;border-radius:8px}
+#messages{height:140px;overflow:auto;padding:6px;border-radius:6px;background:rgba(0,0,0,0.2);margin-bottom:8px}
+#messages .msg{margin:4px 0;padding:6px;border-radius:6px}
+#messages .me{background:rgba(56,189,248,0.12);text-align:right}
+#messages .peer{background:rgba(255,255,255,0.03)}
+#chat-controls{display:flex;gap:8px}
+input#msgInput{flex:1;padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit}
+.note{margin-top:10px;font-size:12px;color:var(--muted)}

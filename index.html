@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Простой Tatar Chatroulette</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Татар Чат Рулетка — простой</h1>
+
+    <div id="videos">
+      <div class="video-box">
+        <div class="label">Ты</div>
+        <video id="localVideo" autoplay muted playsinline></video>
+      </div>
+      <div class="video-box">
+        <div class="label">Собеседник</div>
+        <video id="remoteVideo" autoplay playsinline></video>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button id="startBtn">Поиск собеседника</button>
+      <button id="nextBtn" disabled>Следующий</button>
+      <span id="status">Готов</span>
+    </div>
+
+    <div id="chat">
+      <div id="messages"></div>
+      <div id="chat-controls">
+        <input id="msgInput" placeholder="Напиши сообщение..." />
+        <button id="sendBtn">Отправить</button>
+      </div>
+    </div>
+
+    <div class="note">Поддержка WebRTC: Chrome/Edge/Firefox. Для работы в интернете нужен HTTPS/WSS (Render.com даёт HTTPS).</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
